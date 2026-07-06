@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Architect | Full-Stack Developer Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/geist@1.3.0/dist/fonts/geist.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#859491",
+                    "surface-container-highest": "#343439",
+                    "secondary-fixed-dim": "#7bd6d1",
+                    "surface-dim": "#121317",
+                    "on-tertiary-fixed": "#1a1c1d",
+                    "tertiary": "#ffffff",
+                    "surface-container-lowest": "#0d0e12",
+                    "on-surface": "#e3e2e8",
+                    "error-container": "#93000a",
+                    "on-primary-fixed": "#00201e",
+                    "outline-variant": "#3c4948",
+                    "secondary-fixed": "#98f2ed",
+                    "error": "#ffb4ab",
+                    "primary": "#ffffff",
+                    "on-secondary-fixed": "#00201f",
+                    "on-tertiary": "#2e3132",
+                    "on-tertiary-container": "#636566",
+                    "surface-bright": "#38393e",
+                    "surface-tint": "#3cdcd1",
+                    "background": "#121317",
+                    "on-secondary": "#003735",
+                    "tertiary-fixed-dim": "#c5c6c7",
+                    "tertiary-container": "#e2e2e3",
+                    "primary-fixed": "#62f9ee",
+                    "on-tertiary-fixed-variant": "#454748",
+                    "on-secondary-container": "#a1fcf7",
+                    "tertiary-fixed": "#e2e2e3",
+                    "surface-container-low": "#1a1b20",
+                    "inverse-primary": "#006a64",
+                    "on-background": "#e3e2e8",
+                    "secondary-container": "#007774",
+                    "inverse-surface": "#e3e2e8",
+                    "inverse-on-surface": "#2f3035",
+                    "surface-container-high": "#292a2e",
+                    "on-error": "#690005",
+                    "surface-container": "#1f1f24",
+                    "on-secondary-fixed-variant": "#00504d",
+                    "on-primary": "#003734",
+                    "primary-fixed-dim": "#3cdcd1",
+                    "secondary": "#7bd6d1",
+                    "surface": "#121317",
+                    "surface-variant": "#343439",
+                    "on-primary-container": "#00716b",
+                    "primary-container": "#62f9ee",
+                    "on-primary-fixed-variant": "#00504b",
+                    "on-error-container": "#ffdad6",
+                    "on-surface-variant": "#bacac7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "container-max": "1200px",
+                    "margin-mobile": "20px",
+                    "unit": "4px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Geist"],
+                    "body-lg": ["Geist"],
+                    "body-md": ["Geist"],
+                    "display": ["Geist"],
+                    "headline-md": ["Geist"],
+                    "code-sm": ["JetBrains Mono"],
+                    "headline-lg": ["Geist"],
+                    "code-label": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "code-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "code-label": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0B0C10;
+            color: #e3e2e8;
+            overflow-x: hidden;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .cyan-glow {
+            box-shadow: 0 0 20px rgba(60, 220, 209, 0.15);
+        }
+
+        .cyan-bloom-hover:hover {
+            box-shadow: 0 0 30px rgba(60, 220, 209, 0.25);
+            border-color: #3cdcd1;
+        }
+
+        .grid-background {
+            background-image: 
+                linear-gradient(to right, rgba(60, 220, 209, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(60, 220, 209, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .terminal-header::before {
+            content: "";
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background: #ff5f56;
+            border-radius: 50%;
+            margin-right: 6px;
+            box-shadow: 16px 0 0 #ffbd2e, 32px 0 0 #27c93f;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- Global Shader Background -->
+<!-- STITCH_SHADER_START:ANIMATION_3 class="fixed inset-0 w-full h-full -z-10 opacity-30 pointer-events-none" -->
+<div class="fixed inset-0 w-full h-full -z-10 opacity-30 pointer-events-none" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_3" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_3');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+varying vec2 v_texCoord;
+uniform float u_time;
+uniform vec2 u_resolution;
+
+float random(vec2 st) {
+    return fract(sin(dot(st.xy, vec2(12.9898,78.233))) * 43758.5453123);
+}
+
+void main() {
+    vec2 uv = v_texCoord;
+    
+    // Create a subtle moving grid/matrix-like field
+    vec2 grid = fract(uv * 10.0 + u_time * 0.05);
+    float line = smoothstep(0.0, 0.02, grid.x) * smoothstep(1.0, 0.98, grid.x) *
+                 smoothstep(0.0, 0.02, grid.y) * smoothstep(1.0, 0.98, grid.y);
+    
+    // Add moving "digital pulses"
+    float pulse = smoothstep(0.8, 1.0, sin(uv.y * 5.0 - u_time * 0.8));
+    
+    // Background color: Deep Charcoal #0B0C10
+    vec3 bgColor = vec3(0.043, 0.047, 0.063);
+    
+    // Accent color: Luminous Cyan #66FCF1
+    vec3 accentColor = vec3(0.4, 0.988, 0.945);
+    
+    // Final composite
+    vec3 color = mix(bgColor, accentColor, line * 0.03); // Subtle grid lines
+    color += accentColor * pulse * 0.05; // Soft moving pulses
+    
+    gl_FragColor = vec4(color, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_3 -->
+<!-- Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-surface-dim/80 backdrop-blur-md border-b border-outline-variant/10">
+<nav class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-gutter h-16">
+<div class="font-code-label text-code-label font-bold tracking-tighter text-primary">
+<span class="text-secondary">&gt;</span> DEV/CORE
+            </div>
+<div class="hidden md:flex gap-8">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 font-code-label text-code-label" href="#work">WORK</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 font-code-label text-code-label" href="#about">ABOUT</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 font-code-label text-code-label" href="#skills">TECH_STACK</a>
+<a class="text-primary font-bold hover:text-primary transition-colors duration-300 font-code-label text-code-label" href="#contact">CONTACT</a>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</nav>
+</header>
+<main class="relative">
+<!-- Hero Section -->
+<section class="min-h-screen flex items-center pt-24 px-margin-mobile md:px-gutter relative grid-background">
+<div class="max-w-container-max mx-auto w-full">
+<div class="max-w-3xl space-y-8 reveal">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container border border-outline-variant/30 rounded-full">
+<span class="w-2 h-2 bg-secondary rounded-full animate-pulse"></span>
+<span class="font-code-sm text-code-sm uppercase tracking-widest text-on-surface-variant">Available for serious inquiries</span>
+</div>
+<h1 class="font-display text-headline-lg-mobile md:text-display text-primary leading-none">
+                        Crafting High-Impact <span class="text-secondary">Digital Solutions.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Full-stack expertise meets architectural precision. Based in Douala, Cameroon, engineering scalable systems for the global web.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a class="px-8 py-4 bg-primary text-surface-container-lowest font-bold rounded-lg cyan-bloom-hover transition-all flex items-center gap-2 group" href="#work">
+                            View Work 
+                            <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="px-8 py-4 border border-primary text-primary font-bold rounded-lg hover:bg-primary/5 transition-all" href="#contact">
+                            Contact Me
+                        </a>
+</div>
+</div>
+<!-- Terminal Decorative Element -->
+<div class="hidden lg:block absolute right-gutter bottom-24 w-1/3 reveal" style="transition-delay: 200ms;">
+<div class="bg-surface-container-low rounded-xl border border-outline-variant/20 overflow-hidden shadow-2xl">
+<div class="bg-surface-container h-10 flex items-center px-4 border-b border-outline-variant/10">
+<div class="terminal-header flex items-center"></div>
+<span class="font-code-sm text-code-sm text-on-tertiary-container ml-12">portfolio.ts</span>
+</div>
+<div class="p-6 font-code-sm text-code-sm space-y-2 opacity-80">
+<p><span class="text-secondary">const</span> <span class="text-primary">developer</span> = {</p>
+<p class="pl-4">name: <span class="text-secondary-fixed">"Full-Stack Engineer"</span>,</p>
+<p class="pl-4">location: <span class="text-secondary-fixed">"Douala, CM"</span>,</p>
+<p class="pl-4">focus: [<span class="text-secondary-fixed">"Scalability"</span>, <span class="text-secondary-fixed">"Precision"</span>],</p>
+<p class="pl-4">status: <span class="text-secondary-fixed">"Building the future"</span></p>
+<p>};</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Work Section -->
+<section class="py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="work">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4 reveal">
+<div class="space-y-4">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Featured Work</h2>
+<p class="text-on-surface-variant font-body-md max-w-lg">Selected projects showcasing technical depth and business impact.</p>
+</div>
+<div class="font-code-label text-code-label text-secondary-fixed-dim">/projects_archive</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<article class="bg-surface-container-low border border-outline-variant/20 rounded-xl overflow-hidden reveal group hover:border-secondary/50 transition-colors">
+<div class="h-64 relative overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A clean, minimalist dark-themed financial dashboard UI with glowing cyan charts and abstract data visualizations. The aesthetic is high-tech and professional, featuring subtle grid lines and a premium dark gray and primary cyan color palette. The lighting is focused and cinematic, emphasizing technical precision." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCzg-jUushvPLdK8Ke0btPEaJG1pOOnD1iLWjCup_oP4Lfi7rf1SMpCl37ENEp7cWzzA4jPOFwU3IyN2U02q8fA6NhKs263jO9wksGK1ZSlaiVNcrSn1TWBZAz1serUUGJNyiee0ecBUZ5sdFwwI6XDh3e8L1FhMUSSwTUMa5hGUuV3RJGm5DpjS3Lb2vLV8RZXu8ZWhckMjolGxZJoiNg2K849Xwjaoh7BRBwdGfeLrGXJmXpaRaM9xPYwjARk3xMShc7KcHmul_A')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low to-transparent opacity-60"></div>
+</div>
+<div class="p-8 space-y-6">
+<div class="space-y-2">
+<h3 class="font-headline-md text-headline-md text-primary">FinTech Dashboard</h3>
+<p class="text-on-surface-variant text-body-md">Optimized transaction processing for scale.</p>
+</div>
+<ul class="space-y-3 font-code-sm text-code-sm text-on-surface">
+<li class="flex items-start gap-2"><span class="text-secondary material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span> Reduced latency by 40%</li>
+<li class="flex items-start gap-2"><span class="text-secondary material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span> Secure OAuth2 integration</li>
+<li class="flex items-start gap-2"><span class="text-secondary material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span> Real-time analytics</li>
+</ul>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2 py-1 bg-surface-container-highest rounded font-code-sm text-[10px] text-secondary uppercase tracking-tighter">React</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded font-code-sm text-[10px] text-secondary uppercase tracking-tighter">Node.js</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded font-code-sm text-[10px] text-secondary uppercase tracking-tighter">AWS</span>
+</div>
+</div>
+</article>
+<!-- Project 2 -->
+<article class="bg-surface-container-low border border-outline-variant/20 rounded-xl overflow-hidden reveal group hover:border-secondary/50 transition-colors" style="transition-delay: 150ms;">
+<div class="h-64 relative overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="An abstract visualization of a high-performance headless e-commerce engine. The image features architectural layers of code and data pipelines in a dark, luminous space. Primary colors are deep midnight blues and brilliant electric cyan glows, symbolizing speed and reliability. Professional, architectural, and clean UI style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBg8B1YW7VcrcEFU2ri61472JuoK1IzoKV7Au7zGxqkBegc0WviwMq6Y_Yh_ISdlat171Lzbq6xhKMC7uEuDozSV7Q_DhCCgcKlNKpfM7fLO0oC8oVZuZTwdx1if7jooLFqtSxcEgDl6Gpjdi3EUuMtqVvjWqs3mJlAIz3jbifb_U_2mNPbaNSwDs2a5JZhYPGDFBHvZiGy_j1d-RFjJu9lt2xtEulhRk3_Lc5bsAynSTn8-QLI4v-eevbxjS3gD86D5jo7uWSLfNg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low to-transparent opacity-60"></div>
+</div>
+<div class="p-8 space-y-6">
+<div class="space-y-2">
+<h3 class="font-headline-md text-headline-md text-primary">E-Commerce Engine</h3>
+<p class="text-on-surface-variant text-body-md">High-performance headless commerce.</p>
+</div>
+<ul class="space-y-3 font-code-sm text-code-sm text-on-surface">
+<li class="flex items-start gap-2"><span class="text-secondary material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span> Multi-region availability</li>
+<li class="flex items-start gap-2"><span class="text-secondary material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span> Automated CI/CD</li>
+<li class="flex items-start gap-2"><span class="text-secondary material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span> 99.9% uptime</li>
+</ul>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2 py-1 bg-surface-container-highest rounded font-code-sm text-[10px] text-secondary uppercase tracking-tighter">Next.js</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded font-code-sm text-[10px] text-secondary uppercase tracking-tighter">Go</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded font-code-sm text-[10px] text-secondary uppercase tracking-tighter">PostgreSQL</span>
+</div>
+</div>
+</article>
+<!-- Project 3 -->
+<article class="bg-surface-container-low border border-outline-variant/20 rounded-xl overflow-hidden reveal group hover:border-secondary/50 transition-colors" style="transition-delay: 300ms;">
+<div class="h-64 relative overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A stylized digital map showing complex logistics and supply chain routes. The aesthetic is monochromatic dark gray with vibrant cyan glowing lines indicating connections. Geometric nodes and technical data overlays represent geospatial data indexing. The style is premium, technical, and architectural, fitting for a developer portfolio." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBIEIpCuKjjCLPpTWMbc_Gd-761sxsmBH-0URCRBrbxG_xyTAsu9Sbil59mbK95zBkwxLqEmYkaezYC30yRG5xLXD9kK4bCe0VQZwvKD03-cYqc3rne1KyBTlAJjOaPb2OC-Sw8ac_3iUfE7U1OE0AP7LRoSSVKpLrgDrQ5I3f8hYSxPAZFZ0ZiWjrzCiGCtEtmN4qCvx_ZZkYQp9EfgpL2lHU64X9wy2ARLud123FO0XhgPXDYSJ5RkxY7VYd4QS-u13B4dtBGXZ8')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low to-transparent opacity-60"></div>
+</div>
+<div class="p-8 space-y-6">
+<div class="space-y-2">
+<h3 class="font-headline-md text-headline-md text-primary">Logistics API</h3>
+<p class="text-on-surface-variant text-body-md">Streamlined supply chain tracking.</p>
+</div>
+<ul class="space-y-3 font-code-sm text-code-sm text-on-surface">
+<li class="flex items-start gap-2"><span class="text-secondary material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span> Geospatial data indexing</li>
+<li class="flex items-start gap-2"><span class="text-secondary material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span> Microservices architecture</li>
+<li class="flex items-start gap-2"><span class="text-secondary material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span> RESTful API design</li>
+</ul>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2 py-1 bg-surface-container-highest rounded font-code-sm text-[10px] text-secondary uppercase tracking-tighter">Python</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded font-code-sm text-[10px] text-secondary uppercase tracking-tighter">Docker</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded font-code-sm text-[10px] text-secondary uppercase tracking-tighter">Kubernetes</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto border-t border-outline-variant/10" id="about">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-8">Engineering Excellence</h2>
+<div class="space-y-6 text-on-surface-variant font-body-lg">
+<p>
+                            I believe in software as craftsmanship. My approach centers on solving complex business problems through clean, scalable engineering. Every line of code is an architectural decision aimed at performance and reliability.
+                        </p>
+<p>
+                            Based in the growing tech hub of Douala, I bridge the gap between abstract business requirements and high-performance technical reality. My niche is <span class="text-secondary">scalable enterprise web applications</span> that don't just work, but excel under load.
+                        </p>
+<div class="pt-4 flex gap-8">
+<div>
+<div class="text-headline-md text-primary font-bold">6+</div>
+<div class="text-code-sm text-on-tertiary-container uppercase tracking-widest">Years Exp</div>
+</div>
+<div>
+<div class="text-headline-md text-primary font-bold">20+</div>
+<div class="text-code-sm text-on-tertiary-container uppercase tracking-widest">Projects</div>
+</div>
+</div>
+</div>
+</div>
+<div class="relative reveal" style="transition-delay: 200ms;">
+<div class="aspect-square bg-surface-container-high rounded-2xl border border-outline-variant/20 overflow-hidden shadow-2xl relative group">
+<div class="w-full h-full bg-cover bg-center grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A professional close-up of a developer's workspace in a dark, atmospheric setting. A high-end mechanical keyboard, a large monitor displaying clean TypeScript code, and a subtle green plant in the corner. The lighting is moody with cyan accents reflecting off the glass desk. A sophisticated, premium aesthetic for a senior software engineer." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCOPVjvRUpuYtiUF5v3mwRH6eD85Y3veHystP7BdlC_nKMHw25Hbu_mB_Dl5uEUPxkx3HCMfVYdOlp9ooKnlTRDOh7j6YSAQeEGW1CE3pMDlg9aEuDX4PqpL2mVrj-PDqpoSi0H4kdTJlOdvbEd9lcYv_1Afdi0rBqBU2528sfPXq19kX2m5r_6tM5iHqw9rD-uJ4CB2d611USB9qRwnUyIH1WQ3Y2kjcMAy4J--oDRppLmPjMtc6MAbndGR0_QVsWcRZEhFnLG-jI')"></div>
+<div class="absolute inset-0 bg-secondary/10 mix-blend-overlay"></div>
+</div>
+<!-- Technical Motif Overlay -->
+<div class="absolute -bottom-8 -left-8 p-6 bg-surface-container-highest border border-secondary/30 rounded-xl hidden md:block">
+<span class="font-code-label text-code-label text-secondary block mb-1">CURRENT_STATUS</span>
+<span class="text-primary font-bold">Architecting Scalable APIs</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto bg-surface-container-low/50 rounded-3xl border border-outline-variant/10" id="skills">
+<div class="text-center mb-16 reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Technical Arsenal</h2>
+<p class="text-on-surface-variant font-body-md mt-4">Tools and technologies engineered for performance.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Group 1 -->
+<div class="p-8 bg-surface-dim border border-outline-variant/20 rounded-xl reveal" style="transition-delay: 0ms;">
+<div class="w-12 h-12 bg-secondary/10 flex items-center justify-center rounded-lg text-secondary mb-6">
+<span class="material-symbols-outlined" data-icon="code">code</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-primary mb-4">Languages</h3>
+<ul class="space-y-3 font-code-label text-code-label text-on-surface-variant">
+<li>JS / TypeScript</li>
+<li>Golang</li>
+<li>Python</li>
+</ul>
+</div>
+<!-- Group 2 -->
+<div class="p-8 bg-surface-dim border border-outline-variant/20 rounded-xl reveal" style="transition-delay: 100ms;">
+<div class="w-12 h-12 bg-secondary/10 flex items-center justify-center rounded-lg text-secondary mb-6">
+<span class="material-symbols-outlined" data-icon="layers">layers</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-primary mb-4">Frontend</h3>
+<ul class="space-y-3 font-code-label text-code-label text-on-surface-variant">
+<li>React / Next.js</li>
+<li>Tailwind CSS</li>
+<li>Design Systems</li>
+</ul>
+</div>
+<!-- Group 3 -->
+<div class="p-8 bg-surface-dim border border-outline-variant/20 rounded-xl reveal" style="transition-delay: 200ms;">
+<div class="w-12 h-12 bg-secondary/10 flex items-center justify-center rounded-lg text-secondary mb-6">
+<span class="material-symbols-outlined" data-icon="database">database</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-primary mb-4">Backend</h3>
+<ul class="space-y-3 font-code-label text-code-label text-on-surface-variant">
+<li>Node.js / Express</li>
+<li>PostgreSQL</li>
+<li>Redis / Caching</li>
+</ul>
+</div>
+<!-- Group 4 -->
+<div class="p-8 bg-surface-dim border border-outline-variant/20 rounded-xl reveal" style="transition-delay: 300ms;">
+<div class="w-12 h-12 bg-secondary/10 flex items-center justify-center rounded-lg text-secondary mb-6">
+<span class="material-symbols-outlined" data-icon="cloud">cloud</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-primary mb-4">Cloud / DevOps</h3>
+<ul class="space-y-3 font-code-label text-code-label text-on-surface-variant">
+<li>AWS Ecosystem</li>
+<li>Docker / K8s</li>
+<li>CI/CD Automation</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-16 reveal">Experience</h2>
+<div class="space-y-12 relative">
+<!-- Vertical Line -->
+<div class="absolute left-0 md:left-1/2 top-0 bottom-0 w-[1px] bg-outline-variant/20 -translate-x-1/2 hidden md:block"></div>
+<!-- Entry 1 -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-24 reveal">
+<div class="md:text-right">
+<div class="text-secondary font-code-label text-code-label mb-2">2020 - PRESENT</div>
+<h3 class="text-headline-md text-primary">Senior Developer</h3>
+<div class="text-on-surface-variant font-bold">Tech Corp</div>
+</div>
+<div class="bg-surface-container-low p-8 border border-outline-variant/20 rounded-xl relative">
+<!-- Connector Dot -->
+<div class="absolute top-10 -left-[53px] w-3 h-3 bg-secondary rounded-full hidden md:block border-4 border-surface-dim"></div>
+<p class="text-on-surface-variant font-body-md mb-4">Leading the architectural design and implementation of high-traffic enterprise solutions.</p>
+<ul class="space-y-3 font-body-md text-on-surface">
+<li class="flex items-start gap-2"><span class="text-secondary mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span> Architected a microservices ecosystem supporting 1M+ active users.</li>
+<li class="flex items-start gap-2"><span class="text-secondary mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span> Spearheaded the migration from legacy monolith to React/Node.js stack.</li>
+<li class="flex items-start gap-2"><span class="text-secondary mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span> Mentored a team of 12 developers on best practices and system design.</li>
+</ul>
+</div>
+</div>
+<!-- Entry 2 -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-24 reveal" style="transition-delay: 200ms;">
+<div class="md:order-2">
+<div class="text-secondary font-code-label text-code-label mb-2">2018 - 2020</div>
+<h3 class="text-headline-md text-primary">Software Engineer</h3>
+<div class="text-on-surface-variant font-bold">Web Solutions</div>
+</div>
+<div class="bg-surface-container-low p-8 border border-outline-variant/20 rounded-xl relative md:order-1">
+<!-- Connector Dot -->
+<div class="absolute top-10 -right-[51px] w-3 h-3 bg-secondary rounded-full hidden md:block border-4 border-surface-dim"></div>
+<p class="text-on-surface-variant font-body-md mb-4">Delivered bespoke web applications for international clients focusing on speed and UI precision.</p>
+<ul class="space-y-3 font-body-md text-on-surface">
+<li class="flex items-start gap-2"><span class="text-secondary mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span> Optimized database queries resulting in a 60% performance boost.</li>
+<li class="flex items-start gap-2"><span class="text-secondary mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span> Integrated complex third-party APIs for logistics and payment providers.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-section-gap bg-surface-container-lowest border-y border-outline-variant/10">
+<div class="px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary text-center mb-16 reveal">Client Impact</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 reveal">
+<div class="p-8 bg-surface-dim border-l-2 border-secondary/50 italic text-on-surface-variant font-body-lg">
+                        "The level of technical precision brought to our logistics project was unparalleled. A rare find who understands both code and business logic."
+                        <div class="mt-6 not-italic">
+<div class="text-primary font-bold">Jean-Paul Mboma</div>
+<div class="text-code-sm text-on-tertiary-container uppercase">CTO, Sahel Logistics</div>
+</div>
+</div>
+<div class="p-8 bg-surface-dim border-l-2 border-secondary/50 italic text-on-surface-variant font-body-lg">
+                        "Reliable, high-performance, and scalable. Our fintech platform has seen zero downtime since the architectural overhaul."
+                        <div class="mt-6 not-italic">
+<div class="text-primary font-bold">Sarah Williams</div>
+<div class="text-code-sm text-on-tertiary-container uppercase">Founder, Nexus Finance</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="contact">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 reveal">
+<div class="space-y-8">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Let's Build Something <br/><span class="text-secondary">Exceptional.</span></h2>
+<p class="text-on-surface-variant font-body-lg max-w-md">
+                        Available for strategic projects and technical consulting. Drop a message to start the conversation.
+                    </p>
+<div class="flex gap-6">
+<a class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center text-primary hover:border-secondary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="alternate_email">alternate_email</span>
+</a>
+<a class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center text-primary hover:border-secondary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="link">link</span>
+</a>
+<a class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center text-primary hover:border-secondary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+</a>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20">
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="font-code-label text-code-label text-on-tertiary-container uppercase tracking-widest">Full Name</label>
+<input class="w-full bg-surface-dim border border-outline-variant/30 rounded-lg p-4 text-primary focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" placeholder="Enter your name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-code-label text-code-label text-on-tertiary-container uppercase tracking-widest">Email Address</label>
+<input class="w-full bg-surface-dim border border-outline-variant/30 rounded-lg p-4 text-primary focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" placeholder="name@company.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-code-label text-code-label text-on-tertiary-container uppercase tracking-widest">Message</label>
+<textarea class="w-full bg-surface-dim border border-outline-variant/30 rounded-lg p-4 text-primary focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" placeholder="Project details or inquiry..." rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-primary text-surface-container-lowest font-bold rounded-lg cyan-bloom-hover transition-all">
+                            Initialize Inquiry
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-dim border-t border-outline-variant/5 py-section-gap px-margin-mobile md:px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto gap-8">
+<div class="font-code-label text-code-label text-primary">
+                © 2024 ARCHITECT. ENGINEERED FOR PERFORMANCE.
+            </div>
+<div class="flex gap-8 font-code-sm text-code-sm text-on-tertiary-container uppercase">
+<a class="hover:text-secondary-fixed-dim transition-colors" href="#">GitHub</a>
+<a class="hover:text-secondary-fixed-dim transition-colors" href="#">LinkedIn</a>
+<a class="hover:text-secondary-fixed-dim transition-colors" href="#">Email</a>
+<a class="hover:text-secondary-fixed-dim transition-colors" href="#">Source</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Intersection Observer for reveal animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add micro-interaction to form inputs
+        const inputs = document.querySelectorAll('input, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.querySelector('label').classList.add('text-secondary');
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.querySelector('label').classList.remove('text-secondary');
+            });
+        });
+    </script>
+</body></html>
