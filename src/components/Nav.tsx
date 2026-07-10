@@ -14,7 +14,10 @@ export default function Nav() {
           <a href="#about" className="hidden font-mono text-xs uppercase tracking-widest text-muted transition-colors hover:text-ink sm:inline">
             About
           </a>
-          <a href="#contact" className="hidden font-mono text-xs uppercase tracking-widest text-muted transition-colors hover:text-ink sm:inline">
+          <a
+            href="#contact"
+            className="rounded-md bg-cta px-4 py-1.5 font-mono text-xs uppercase tracking-widest text-cta-ink transition-opacity hover:opacity-90"
+          >
             Contact
           </a>
           <ThemeToggle />

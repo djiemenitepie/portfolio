@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function About() {
   return (
     <section id="about" className="mx-auto max-w-5xl border-t border-border px-5 py-20 md:px-6 md:py-28">
@@ -15,20 +17,38 @@ export default function About() {
             actually mine. I care more about a project working correctly under real
             conditions than about how it looks in a screenshot.
           </p>
-        </div>
 
-        <div className="flex gap-10 md:flex-col md:gap-8">
-          <div>
-            <div className="text-3xl font-bold text-ink">2+</div>
-            <div className="mt-1 font-mono text-xs uppercase tracking-widest text-muted">
-              Years experience
+          <div className="flex gap-10 pt-4">
+            <div>
+              <div className="text-3xl font-bold text-ink">2+</div>
+              <div className="mt-1 font-mono text-xs uppercase tracking-widest text-muted">
+                Years experience
+              </div>
+            </div>
+            <div>
+              <div className="text-3xl font-bold text-ink">17+</div>
+              <div className="mt-1 font-mono text-xs uppercase tracking-widest text-muted">
+                Projects shipped
+              </div>
             </div>
           </div>
-          <div>
-            <div className="text-3xl font-bold text-ink">17+</div>
-            <div className="mt-1 font-mono text-xs uppercase tracking-widest text-muted">
-              Projects shipped
-            </div>
+        </div>
+
+        <div className="relative overflow-hidden rounded-lg border border-border bg-surface">
+          <div className="relative aspect-[3/4] w-full">
+            <Image
+              src="/dentech-headshot.jpg"
+              alt="DenTech"
+              fill
+              sizes="(min-width: 768px) 320px, 100vw"
+              className="object-cover grayscale transition-all duration-500 hover:grayscale-0"
+              priority={false}
+            />
+          </div>
+          <div className="absolute bottom-3 left-3 rounded-md bg-canvas/85 px-3 py-1.5 backdrop-blur-sm">
+            <span className="font-mono text-xs uppercase tracking-widest text-ink">
+              DenTech · Buea, CM
+            </span>
           </div>
         </div>
       </div>

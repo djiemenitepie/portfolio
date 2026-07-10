@@ -21,16 +21,16 @@ export default function Hero() {
 
         <div className="flex flex-wrap gap-4 pt-2">
           <a
-            href="#work"
-            className="rounded-md bg-accent px-6 py-3 text-sm font-medium text-canvas transition-opacity hover:opacity-90"
-          >
-            View work
-          </a>
-          <a
             href="#contact"
-            className="rounded-md border border-border px-6 py-3 text-sm font-medium text-ink transition-colors hover:border-accent"
+            className="rounded-md bg-cta px-6 py-3 text-sm font-medium text-cta-ink transition-opacity hover:opacity-90"
           >
             Get in touch
+          </a>
+          <a
+            href="#work"
+            className="rounded-md border border-border px-6 py-3 text-sm font-medium text-ink transition-colors hover:border-accent"
+          >
+            View work
           </a>
         </div>
       </div>

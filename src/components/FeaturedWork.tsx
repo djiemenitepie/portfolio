@@ -1,21 +1,24 @@
 const projects = [
   {
-    name: "Ledger",
+    name: "TomatoGuard",
     description:
-      "A small-business invoicing dashboard. Built the data model and auth from scratch, then used Claude to iterate quickly on the UI once the backend was solid.",
-    tags: ["Next.js", "PostgreSQL", "Tailwind"],
+      "A tomato-leaf disease detector — trained an image classification model on leaf photos, then shipped a web interface so anyone can upload a photo and get a diagnosis.",
+    tags: ["Machine Learning", "HTML", "Vercel"],
+    href: "https://github.com/djiemenitepie/tomatoguard-site",
   },
   {
-    name: "Fieldnotes",
+    name: "Task Manager",
     description:
-      "A note-taking app used as a deliberate test of agentic coding: how far an AI agent could get unsupervised on a real feature, and where a human had to step in.",
-    tags: ["React", "Node.js", "SQLite"],
+      "A cross-platform task manager built with Flutter — one codebase shipping to Android, iOS, web, and desktop.",
+    tags: ["Flutter", "Dart"],
+    href: "https://github.com/djiemenitepie/MAD400-LMUI250757-TaskManager",
   },
   {
-    name: "Palette",
+    name: "Recipe API",
     description:
-      "A contrast-checking tool for design systems, prompted into existence in an afternoon, then hardened by hand for the edge cases the first draft missed.",
-    tags: ["TypeScript", "Vite"],
+      "A backend for recipe management — full CRUD, advanced filtering, and a MongoDB data layer built with Node.js and Express.",
+    tags: ["Node.js", "Express", "MongoDB"],
+    href: "https://github.com/djiemenitepie/JS_CA",
   },
 ];
 
@@ -36,8 +39,11 @@ export default function FeaturedWork() {
 
       <div className="grid gap-6 md:grid-cols-3">
         {projects.map((project) => (
-          <article
+          <a
             key={project.name}
+            href={project.href}
+            target={project.href.startsWith("http") ? "_blank" : undefined}
+            rel={project.href.startsWith("http") ? "noopener noreferrer" : undefined}
             className="flex flex-col justify-between gap-6 rounded-lg border border-border bg-surface p-6 transition-colors hover:border-accent"
           >
             <div className="space-y-3">
@@ -54,7 +60,7 @@ export default function FeaturedWork() {
                 </span>
               ))}
             </div>
-          </article>
+          </a>
         ))}
       </div>
     </section>

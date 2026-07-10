@@ -1,5 +1,4 @@
-const links = [
-  { label: "Email", value: "dentech966@gmail.com", href: "mailto:dentech966@gmail.com" },
+const secondaryLinks = [
   { label: "GitHub", value: "github.com/djiemenitepie", href: "https://github.com/djiemenitepie/" },
   {
     label: "LinkedIn",
@@ -22,7 +21,14 @@ export default function Contact() {
       </div>
 
       <div className="mt-10 grid gap-4 sm:grid-cols-3">
-        {links.map((link) => (
+        <a
+          href="mailto:dentech966@gmail.com"
+          className="rounded-lg bg-cta p-5 text-cta-ink transition-opacity hover:opacity-90 sm:col-span-1"
+        >
+          <div className="font-mono text-xs uppercase tracking-widest opacity-80">Email</div>
+          <div className="mt-2 text-sm font-medium">dentech966@gmail.com</div>
+        </a>
+        {secondaryLinks.map((link) => (
           <a
             key={link.label}
             href={link.href}
